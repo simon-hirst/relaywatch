@@ -1,5 +1,18 @@
 # RelayWatch
 
+<!-- repository-standardiser: badges -->
+[![Download Source](https://img.shields.io/badge/Download_Source-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/relaywatch/releases/latest)
+
+[![Latest Release](https://img.shields.io/github/v/release/simon-hirst/relaywatch)](https://github.com/simon-hirst/relaywatch/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/simon-hirst/relaywatch/total)](https://github.com/simon-hirst/relaywatch/releases)
+[![Build](https://github.com/simon-hirst/relaywatch/actions/workflows/ci.yml/badge.svg)](https://github.com/simon-hirst/relaywatch/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/simon-hirst/relaywatch)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/simon-hirst/relaywatch)](https://github.com/simon-hirst/relaywatch/stargazers)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%28WSL2%29%20%7C%20macOS%20%7C%20Linux-blue)](https://github.com/simon-hirst/relaywatch/releases/latest)
+<!-- /repository-standardiser: badges -->
+
+
 A cross-platform watchdog for Claude Code and Codex. Track usage limits, hand off work before a quota runs out, and get notified when an agent needs your decision.
 
 **Windows (WSL2) · macOS · Linux**
@@ -297,3 +310,17 @@ The [CI workflow](.github/workflows/ci.yml) runs the Unix supervisor suite on Li
 Issues and pull requests are welcome, especially for CLI compatibility, supported terminal environments, and notification reliability. Include the operating system, CLI versions and relevant error output, and **remove tokens, session identifiers and other secrets** from logs before sharing them.
 
 MIT licensed. RelayWatch is an independent project, unaffiliated with the providers it monitors. See [SECURITY.md](SECURITY.md) for trust boundaries, [CHANGELOG.md](CHANGELOG.md) for changes and [HISTORY.md](HISTORY.md) for the disclosed reconstructed history of earlier commits.
+
+<!-- repository-standardiser: footer -->
+## Licence and project links
+
+RelayWatch is licensed under the [MIT Licence](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidance, [SECURITY.md](SECURITY.md) for trust boundaries and [CHANGELOG.md](CHANGELOG.md) for version history.
+
+---
+
+**If you find RelayWatch useful, consider giving the repository a star!**
+
+[![Star on GitHub](https://img.shields.io/badge/Star_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/relaywatch)
+[![Report a Bug](https://img.shields.io/badge/Report_a_Bug-red?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/relaywatch/issues/new)
+[![Download](https://img.shields.io/badge/Download_Source-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/relaywatch/releases/latest)
+<!-- /repository-standardiser: footer -->
